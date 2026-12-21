@@ -1,0 +1,10 @@
+{
+    "title": "bdb project",
+    "version": "1",
+    "width": 640,
+    "height": 360,
+    "window_width": 1280,
+    "window_height": 800,
+    "bar_color": [20, 0, 40],
+    "integer_scale": false
+}
