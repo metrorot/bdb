@@ -1,8 +1,8 @@
-<h2 align="center">3bd</h2>
+<h2 align="center">bdb</h2>
 <p align="center">\ ~ = - - x - - = ~ /<br><br></p>
 
 <p align="center">
-3bd, or "3 bad decisions" is the [love2d] wrapper and toolbox behind [metrofunk]() and [other projects](). 3bd features game development tools, documentation, and features surrounding love2d.
+bdb, or "badb002" is the [love2d] wrapper and toolbox behind [metrofunk]() and [other projects](). bdb features game development tools, documentation, and features surrounding love2d.
 </p>
 
 ---
@@ -11,7 +11,7 @@
 <p align="center">\ ~ = - - x - - = ~ /<br><br></p>
 
 <p align="right">
-the goal and focus of 3bd is "allow for easier implementation of ideas, visions, and concepts into creative projects."<br>3bd isn't strictly meant for just creating games, you can bring your stories, visualizers, pages, applications, any of the mix to life.
+the goal and focus of bdb is "allow for easier implementation of ideas, visions, and concepts into creative projects."<br>bdb isn't strictly meant for just creating games, you can bring your stories, visualizers, pages, applications, any of the mix to life.
 </p>
 
 ---
@@ -20,7 +20,7 @@ the goal and focus of 3bd is "allow for easier implementation of ideas, visions,
 <p align="center">\ ~ = - - x - - = ~ /<br><br></p>
 
 <p align="center">there are a lot of features to implement, but the main roadmap is as follows:</p>
-[ ] 3bd.json configuration<br>
+[ ] bdb.json configuration<br>
 [ ] audio playback and visual rendering<br>
 [ ] "drag and drop" asset implementation<br>
 [ ] particle system<br>
